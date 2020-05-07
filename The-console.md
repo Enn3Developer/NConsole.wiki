@@ -1,3 +1,3 @@
-NConsole uses the console class for passing the inputs to the register. Before using it you have to initialize the console like this: `console = console.Console("> ", commands_register)`. The first parameter it's the prefix that console prints before the user input, the second parameter it's the command register where the console has to send the user inputs.
+NConsole uses the console class for passing the inputs to the register. Before using it you have to initialize the console like this: `console = console.Console("> ", commands_register)`. The first parameter is the prefix that console prints before the user input, the second parameter is the command register where the console has to send the user inputs.
 Now for check a command you have to use the `update` function like this:
 `console.update()` then your script is done!
